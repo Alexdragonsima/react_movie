@@ -9,7 +9,7 @@ class Main extends React.Component {
     constructor(props) {
         super(props);
         this.setState({ loading: true })
-        fetch(`https://omdbapi.com/?i=tt3896198&apikey=57c4229e&s=Matrix`)
+        fetch(`https://omdbapi.com/?apikey=57c4229e&s=Matrix`)
             .then(response => response.json())
             .then
             (
@@ -26,7 +26,7 @@ class Main extends React.Component {
         // .then(response => response.json())
         // .then(data => this.setState({movies:data.Search, loading:false, count:data.totalResults}))
         this.setState({ loading: true })
-        fetch(`https://omdbapi.com/?i=tt3896198&apikey=57c4229e&s=Matrix`)
+        fetch(`https://omdbapi.com/?apikey=57c4229e&s=Matrix`)
             .then(response => response.json())
             .then
             (
@@ -40,7 +40,7 @@ class Main extends React.Component {
     }
     searchMovie = (str, type = 'all', page) => {
         this.setState({ loading: true })
-        fetch(`https://omdbapi.com/?i=tt3896198&apikey=57c4229e&s=${str.trim()}${type !== 'all' ? `&type=${type}` : ''}${`&page=${page}`}`)
+        fetch(`https://omdbapi.com/?apikey=57c4229e&s=${str.trim()}${type !== 'all' ? `&type=${type}` : ''}${`&page=${page}`}`)
             .then(response => response.json())
             .then
             (
