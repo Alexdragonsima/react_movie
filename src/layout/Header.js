@@ -7,7 +7,7 @@ function Header()
             <div className='wrap'>
                 <div className='logo'>Video</div>
                 <div className='right'>
-                    <div>+7(123)11 44 50</div>
+                    <div>+7(123)311 44 55</div>
                     <div>masha@dasha.ru</div>
                 </div>
             </div>

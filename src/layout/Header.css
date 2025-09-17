@@ -1,21 +1,22 @@
-.header {
-    background: rgb(0, 81, 153);
-    color: #fff;
+.header
+{
+    background: rgb(0,91,151);
+    color: #FFF;
     padding: 20px;
     box-sizing: border-box;
 }
-
-.header .wrap {
+.header .wrap
+{
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
-
-.right {
+.right
+{
     text-align: right;
 }
-
-.logo {
+.logo
+{
     font-size: 20px;
     font-weight: bold;
 }

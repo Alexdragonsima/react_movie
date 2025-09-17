@@ -1,11 +1,11 @@
-import './Footer.css'
+import './Footer.css';
 
-function Footer() {
-    return (
+function Footer()
+{
+    return(
         <div className='footer'>
-            copyright - {new Date().getFullYear()}
+                Copyright - {new Date().getFullYear()}
         </div>
     )
 }
-
 export default Footer;
